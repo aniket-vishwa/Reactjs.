@@ -1,0 +1,19 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Apply Open Sans globally if not already set by Tailwind's font-sans */
+/* This is often redundant if you configured fontFamily.sans in tailwind.config.js */
+/* body {
+  font-family: 'Open Sans', sans-serif;
+} */
+
+/* You can also define custom CSS variables for your colors if you use them outside Tailwind */
+:root {
+  --color-primary: #8bc548;
+  --color-secondary: #f1f7f1;
+  --color-danger: #ef4444
+}
